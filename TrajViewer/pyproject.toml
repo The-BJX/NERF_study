@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trajviewer"
+version = "0.1.0"
+description = "PoseCamera 采集包的位姿解算、轨迹预览与首尾重合先验去误差"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23", "Pillow>=9.0"]
+
+[project.scripts]
+trajviewer = "trajviewer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["trajviewer*"]

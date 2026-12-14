@@ -1,0 +1,30 @@
+# --- credentials (never commit) -------------------------------------------
+server_data.json
+*.pem
+*.key
+.env
+
+# --- large data / videos / intermediate artefacts ---------------------------
+true_world_data/
+_frames/
+_scratch_real/
+exports/
+nerf_lab/data/
+nerf_lab/runs/
+sample_mmd_model/
+TrajViewer/*.zip
+
+# --- python / build noise ---------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.log
+
+# --- editors / OS -----------------------------------------------------------
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

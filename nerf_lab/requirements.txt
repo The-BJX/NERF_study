@@ -1,0 +1,8 @@
+# Runtime dependencies.  PyTorch itself must be installed from the wheel index
+# matching your driver (see README.md / scripts/setup_env.sh), e.g.
+#   pip install torch --index-url https://download.pytorch.org/whl/cu128
+numpy>=1.24
+pillow>=9.0
+
+# optional, only for --tensorboard
+tensorboard>=2.14

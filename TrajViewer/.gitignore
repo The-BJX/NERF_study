@@ -1,0 +1,11 @@
+# TrajViewer
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# 本地调试产物
+_*.png
+_b64.txt
+*.log
