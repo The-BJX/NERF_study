@@ -55,10 +55,12 @@ def look_at(eye, target, up_hint=np.array([0.0, 0.0, -1.0])):
 
 def render(model, extra, c2w, K, scene, prior, sky, device, n_coarse, n_imp, impl="ngp"):
     if impl == "3dgs":
+        from gaussian_splatting.gsplat_backend import render_gaussians_gsplat
         Kt_ = torch.tensor(scene.K, device=device, dtype=torch.float32)
-        rgb, acc = extra(model, torch.tensor(c2w, device=device, dtype=torch.float32),
-                         Kt_, scene.height, scene.width,
-                         bg=tuple(float(c) for c in scene.bg_color), sky=sky)
+        rgb, acc = render_gaussians_gsplat(
+            model, torch.tensor(c2w, device=device, dtype=torch.float32),
+            Kt_, scene.height, scene.width,
+            bg=tuple(float(c) for c in scene.bg_color), sky=sky)
         return rgb, acc.reshape(scene.height, scene.width), \
                torch.zeros(scene.height, scene.width, device=device)
     Kt = torch.tensor(scene.K, device=device, dtype=torch.float32)

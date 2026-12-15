@@ -95,8 +95,10 @@ def main():
         c2w = torch.tensor(look_at(eye, target), device=device, dtype=torch.float32)
         with torch.no_grad():
             if args.impl == "3dgs":
-                rgb, _ = extra(model, c2w, K, scene.height, scene.width, bg=bg,
-                               sky=(sky_color if args.sky else None))
+                from gaussian_splatting.gsplat_backend import render_gaussians_gsplat
+                rgb, _ = render_gaussians_gsplat(model, c2w, K, scene.height,
+                                                 scene.width, bg=bg,
+                                                 sky=(sky_color if args.sky else None))
             else:
                 rgb = render_frame(model, c2w, K, scene.height, scene.width,
                                    scene.near, scene.far, args.n_coarse,
