@@ -1,0 +1,8 @@
+Actsugu 59af63b3924ccc623afd11015b91d2b8bf0ea24d https://github.com/Actsugu/NeRF.git
+BJX e468cdd05a2278d56cb0b2e4f5230896486f5acb https://github.com/The-BJX/NERF_study.git
+gaussian-splatting 54c035f7834b564019656c3e3fcc3646292f727d https://github.com/graphdeco-inria/gaussian-splatting.git
+instant-ngp abe236ee00cf90cfca6e36e65c00435d5b21f50a https://github.com/NVlabs/instant-ngp.git
+k-planes b4cea7212cd5cf2d33889d9b6795873d1e0cd919 https://github.com/sarafridov/k-planes.git
+NeuRBF 8a1e487c4cb2a50cafe4467439e5f0e7d70350ee https://github.com/oppo-us-research/NeuRBF.git
+Rip-NeRF cee8bf077cfe19519c95f4d75865b687ae9f19de https://github.com/JunchenLiu77/Rip-NeRF.git
+Tri-MipRF 5b54a274d338ab64405d8123837e2d393c2262c2 https://github.com/wbhu/Tri-MipRF.git
