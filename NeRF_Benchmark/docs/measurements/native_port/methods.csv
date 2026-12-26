@@ -1,0 +1,40 @@
+tag,description
+random,Random background
+white,White background
+jitter,Color direction jitter
+mask,Mask loss
+mask_jitter,Mask + jitter
+tau,Background thickness
+tau_jitter,Thickness + jitter
+free,Free space only
+rows,Upper-row weighting
+frozen_random,Frozen random decoder
+P2,Chair + Materials
+F6,Designed pair
+P2_tune,Chair pair / full tuning
+F6_tune,Designed pair / full tuning
+P2_mask_jitter,Chair pair + mask + jitter
+F6_mask_jitter,Designed pair + mask + jitter
+solid,Solid interior
+shell,Surface shell
+hybrid,Hybrid density
+occupancy,Local occupancy
+calibrated,Hybrid then images
+hybrid_mask,Hybrid + mask
+hybrid_tau,Hybrid + thickness
+calibrated_mask,Calibrated + mask
+calibrated_tau,Calibrated + thickness
+F6_mask,Designed pair + mask
+F6_tau,Designed pair + thickness
+gs_white,White background
+gs_random,Random background
+gs_rows,Upper-row weighting
+gs_jitter,Direction jitter
+gs_mask,Mask loss
+gs_log,Projected log transmission
+gs_mask_jitter,Mask + jitter
+gs_log_jitter,Log transmission + jitter
+gs_free,Projected free space
+gs_residual,Signed color correction
+gs_finetune,Harmonic fine-tuning
+stock,Original binary / random

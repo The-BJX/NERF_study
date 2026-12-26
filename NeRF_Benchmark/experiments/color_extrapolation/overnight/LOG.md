@@ -1,0 +1,17 @@
+# Research session, 20 December
+04:30 CST. Fixed matched white E plus angular regularizer R (lambda .01, 15 degree teacher), random background factorial A B E R. Same controls, splits, masks, seed and schedule as Phase Two. For a later replay append --replay to override the clock guard. All scripts run from NeRF_Benchmark using environments/core/Scripts/python.exe. Outputs in experiments/color_extrapolation/overnight. Exploratory test sets. Select no hyperparameters using test metrics.
+scripts/night.py newcap_v1,newcap_v2,lego_high R0,A1,B1,E1,R1 206 3000
+2026-12-20 04:34:52.109801 dispatch.py newcap_v1,newcap_v2,lego_high R0,A1,B1,E1,R1 206 3000
+2026-12-20 05:00:46.754950 dispatch.py newcap_v1,newcap_v2,lego_high A1,B1,E1,R1 207,208 3000
+05:01 first factorial done. Initial in-process RAM guard halted between jobs after A1. Restarted using one child per fit. R1 vs E1 at seed 206 improved foreground PSNR by 1.47 and 2.98 dB on the two real shifts, essentially unchanged on Lego High. BG leakage remains substantial on v2. Repeating seeds 207 and 208. Next exploratory factorial J perturbs only RGB elevation uniformly by +/-15 degrees preserving spatial sigma, M adds 0.1 mask MSE, H combines both. Chosen a priori strengths for this follow-up, no search. Evaluate both elevation directions and standard controls.
+2026-12-20 05:46:19.481606 dispatch.py newcap_v1,newcap_v2,lego_high J1,M1,H1 206,207,208 3000
+06:41 all 66 restricted pilots complete. Three-seed H (M + jitter) vs M shows gains in foreground PSNR on both real shifts with similar IoU. M has strong validation but weak real extrapolation. Test standard regressions, then compare camera-center-relative elevation normalization and fixed-direction controls. These are exploratory comparisons on previously examined splits.
+2026-12-20 06:41:36.387299 dispatch.py newcap,pos3b,lego A1,E1,M1,H1 206 3000
+P shifts RGB input elevation by median training center-ray elevation minus current center-ray elevation. Angles use +Z in both terms so the real up-axis sign cancels. Retains azimuth and within-frame deviations. Q sets every RGB elevation to the median while keeping azimuth. Both use M objective. BM and FM add the same mask loss to B and F. Predefine all four on restricted splits. H and M for extended checks, with A as control. No parameter search.
+2026-12-20 07:04:56.861540 dispatch.py newcap_v1,newcap_v2,lego_high P1,Q1,BM1,FM1 206,207,208 3000
+08:11. P and Q recover most of missing real-view quality vs M, but neither consistently outperforms H across PSNR and LPIPS. Removing directions from RGB alone (BM) leads on v1 and loses on v2. Running prespecified longer A/M/H comparisons, fixed seed 206.
+2026-12-20 08:11:53.127591 dispatch.py newcap_v1,newcap_v2,lego_high A1,M1,H1 206 12000
+09:01. Nine 12k A M H fits done. H vs M retains FG gain on both real splits and close to neutral Lego. Since standard mixed views showed a possible regression, repeat standard controls on remaining seeds. Disk above 73 GiB.
+2026-12-20 09:01:15.606188 dispatch.py newcap,pos3b,lego M1,H1 207,208 3000
+09:22 final matched standard Lego seed 208 H queued individually under the same GPU lock after M. Prior matched job 134 training seconds. night_final.py only shifts the time guard to 09:29. night_final.py lego H1 208 3000
+09:27 all 135 fits completed, including the separately queued final H1 control after dispatcher cutoff. 13587 evaluations, all frame checks passed. Minimum logged free disk 65.88 GiB. Table and figures regenerated. No commits or remote writes.

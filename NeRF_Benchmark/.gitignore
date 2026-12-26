@@ -1,0 +1,31 @@
+repos/
+datasets/original/
+datasets/processed/
+environments/*
+!environments/*.txt
+.ruff_cache/
+checkpoints/
+results/images/
+results/videos/
+experiments/
+__pycache__/
+*.pt
+*.pyd
+*.npy
+*.npz
+*.tmp
+
+# Local run state and generated metadata
+/PROGRESS.md
+/datasets/splits/
+/results/metrics/
+/results/metrics_history/
+
+# Publish only the selected synthetic benchmark panels
+/results/figures/*
+!/results/figures/lego-comparison.png
+!/results/figures/lego-long-comparison.png
+!/results/figures/lego-time-comparison.png
+!/results/figures/chair-comparison.png
+!/results/figures/materials-comparison.png
+!/results/figures/validation-geometry.png
