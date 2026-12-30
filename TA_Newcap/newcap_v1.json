@@ -1,0 +1,1409 @@
+{
+ "dataset": "newcap",
+ "train": [
+  {
+   "index": 0,
+   "id": "real_newcap/images/view_0000.png",
+   "deg": 3.6848528170629167
+  },
+  {
+   "index": 1,
+   "id": "real_newcap/images/view_0001.png",
+   "deg": 3.6845117860719157
+  },
+  {
+   "index": 2,
+   "id": "real_newcap/images/view_0002.png",
+   "deg": 3.68417493143067
+  },
+  {
+   "index": 3,
+   "id": "real_newcap/images/view_0003.png",
+   "deg": 3.6836839065548785
+  },
+  {
+   "index": 4,
+   "id": "real_newcap/images/view_0004.png",
+   "deg": 3.683248043447843
+  },
+  {
+   "index": 5,
+   "id": "real_newcap/images/view_0005.png",
+   "deg": 3.6826380838932438
+  },
+  {
+   "index": 6,
+   "id": "real_newcap/images/view_0006.png",
+   "deg": 3.6821026747797965
+  },
+  {
+   "index": 7,
+   "id": "real_newcap/images/view_0007.png",
+   "deg": 3.6813845964114122
+  },
+  {
+   "index": 8,
+   "id": "real_newcap/images/view_0008.png",
+   "deg": 3.680598003119592
+  },
+  {
+   "index": 9,
+   "id": "real_newcap/images/view_0009.png",
+   "deg": 3.679905314114508
+  },
+  {
+   "index": 10,
+   "id": "real_newcap/images/view_0010.png",
+   "deg": 3.678988889624771
+  },
+  {
+   "index": 11,
+   "id": "real_newcap/images/view_0011.png",
+   "deg": 3.678218603073212
+  },
+  {
+   "index": 12,
+   "id": "real_newcap/images/view_0012.png",
+   "deg": 3.677194339265648
+  },
+  {
+   "index": 13,
+   "id": "real_newcap/images/view_0013.png",
+   "deg": 3.676325930726448
+  },
+  {
+   "index": 14,
+   "id": "real_newcap/images/view_0014.png",
+   "deg": 3.675176125143283
+  },
+  {
+   "index": 15,
+   "id": "real_newcap/images/view_0015.png",
+   "deg": 3.674194145640618
+  },
+  {
+   "index": 16,
+   "id": "real_newcap/images/view_0016.png",
+   "deg": 3.6728855474244533
+  },
+  {
+   "index": 17,
+   "id": "real_newcap/images/view_0017.png",
+   "deg": 3.671786509749816
+  },
+  {
+   "index": 18,
+   "id": "real_newcap/images/view_0018.png",
+   "deg": 3.6706731053576913
+  },
+  {
+   "index": 19,
+   "id": "real_newcap/images/view_0019.png",
+   "deg": 3.6695578058074934
+  },
+  {
+   "index": 20,
+   "id": "real_newcap/images/view_0020.png",
+   "deg": 3.6681733861898485
+  },
+  {
+   "index": 21,
+   "id": "real_newcap/images/view_0021.png",
+   "deg": 3.6670289160877805
+  },
+  {
+   "index": 22,
+   "id": "real_newcap/images/view_0022.png",
+   "deg": 3.66557309858843
+  },
+  {
+   "index": 23,
+   "id": "real_newcap/images/view_0023.png",
+   "deg": 3.6641364794764844
+  },
+  {
+   "index": 24,
+   "id": "real_newcap/images/view_0024.png",
+   "deg": 3.662952788131031
+  },
+  {
+   "index": 25,
+   "id": "real_newcap/images/view_0025.png",
+   "deg": 3.6613875224309425
+  },
+  {
+   "index": 26,
+   "id": "real_newcap/images/view_0026.png",
+   "deg": 3.660114050039684
+  },
+  {
+   "index": 27,
+   "id": "real_newcap/images/view_0027.png",
+   "deg": 3.6585586867323943
+  },
+  {
+   "index": 28,
+   "id": "real_newcap/images/view_0028.png",
+   "deg": 3.6573157960806513
+  },
+  {
+   "index": 29,
+   "id": "real_newcap/images/view_0029.png",
+   "deg": 3.6557864177574246
+  },
+  {
+   "index": 30,
+   "id": "real_newcap/images/view_0030.png",
+   "deg": 3.654281157777293
+  },
+  {
+   "index": 31,
+   "id": "real_newcap/images/view_0031.png",
+   "deg": 3.653060430536571
+  },
+  {
+   "index": 32,
+   "id": "real_newcap/images/view_0032.png",
+   "deg": 3.651495331501573
+  },
+  {
+   "index": 33,
+   "id": "real_newcap/images/view_0033.png",
+   "deg": 3.650218145167608
+  },
+  {
+   "index": 34,
+   "id": "real_newcap/images/view_0034.png",
+   "deg": 3.6485955614108674
+  },
+  {
+   "index": 35,
+   "id": "real_newcap/images/view_0035.png",
+   "deg": 3.6472885558403076
+  },
+  {
+   "index": 36,
+   "id": "real_newcap/images/view_0036.png",
+   "deg": 3.646005208537213
+  },
+  {
+   "index": 37,
+   "id": "real_newcap/images/view_0037.png",
+   "deg": 3.644424976406932
+  },
+  {
+   "index": 38,
+   "id": "real_newcap/images/view_0038.png",
+   "deg": 3.643180758492823
+  },
+  {
+   "index": 39,
+   "id": "real_newcap/images/view_0039.png",
+   "deg": 3.641689239317295
+  },
+  {
+   "index": 40,
+   "id": "real_newcap/images/view_0040.png",
+   "deg": 3.640519523288021
+  },
+  {
+   "index": 41,
+   "id": "real_newcap/images/view_0041.png",
+   "deg": 3.639096064797543
+  },
+  {
+   "index": 42,
+   "id": "real_newcap/images/view_0042.png",
+   "deg": 3.6380102428384054
+  },
+  {
+   "index": 43,
+   "id": "real_newcap/images/view_0043.png",
+   "deg": 3.636680166494332
+  },
+  {
+   "index": 44,
+   "id": "real_newcap/images/view_0044.png",
+   "deg": 3.6355753911728517
+  },
+  {
+   "index": 45,
+   "id": "real_newcap/images/view_0045.png",
+   "deg": 3.634198336566172
+  },
+  {
+   "index": 46,
+   "id": "real_newcap/images/view_0046.png",
+   "deg": 3.633171433734531
+  },
+  {
+   "index": 47,
+   "id": "real_newcap/images/view_0047.png",
+   "deg": 3.6320078075076156
+  },
+  {
+   "index": 48,
+   "id": "real_newcap/images/view_0048.png",
+   "deg": 3.6311200515642112
+  },
+  {
+   "index": 49,
+   "id": "real_newcap/images/view_0049.png",
+   "deg": 3.6300284686807034
+  },
+  {
+   "index": 50,
+   "id": "real_newcap/images/view_0050.png",
+   "deg": 3.6291670877324274
+  },
+  {
+   "index": 51,
+   "id": "real_newcap/images/view_0051.png",
+   "deg": 3.6281661838592765
+  },
+  {
+   "index": 52,
+   "id": "real_newcap/images/view_0052.png",
+   "deg": 3.627418702949569
+  },
+  {
+   "index": 53,
+   "id": "real_newcap/images/view_0053.png",
+   "deg": 3.62653052617694
+  },
+  {
+   "index": 54,
+   "id": "real_newcap/images/view_0054.png",
+   "deg": 3.6258484572991425
+  },
+  {
+   "index": 55,
+   "id": "real_newcap/images/view_0055.png",
+   "deg": 3.625072953023559
+  },
+  {
+   "index": 56,
+   "id": "real_newcap/images/view_0056.png",
+   "deg": 3.6245042999275197
+  },
+  {
+   "index": 57,
+   "id": "real_newcap/images/view_0057.png",
+   "deg": 3.623976679030834
+  },
+  {
+   "index": 58,
+   "id": "real_newcap/images/view_0058.png",
+   "deg": 3.6234632953687993
+  },
+  {
+   "index": 59,
+   "id": "real_newcap/images/view_0059.png",
+   "deg": 3.623000265187805
+  },
+  {
+   "index": 60,
+   "id": "real_newcap/images/view_0060.png",
+   "deg": 3.622555901448788
+  },
+  {
+   "index": 61,
+   "id": "real_newcap/images/view_0061.png",
+   "deg": 3.622237273133064
+  },
+  {
+   "index": 62,
+   "id": "real_newcap/images/view_0062.png",
+   "deg": 3.6219797033539822
+  },
+  {
+   "index": 63,
+   "id": "real_newcap/images/view_0063.png",
+   "deg": 3.6217920123471368
+  },
+  {
+   "index": 64,
+   "id": "real_newcap/images/view_0064.png",
+   "deg": 3.621655129756873
+  },
+  {
+   "index": 65,
+   "id": "real_newcap/images/view_0065.png",
+   "deg": 3.6215808198858404
+  },
+  {
+   "index": 66,
+   "id": "real_newcap/images/view_0066.png",
+   "deg": 3.621573664983037
+  },
+  {
+   "index": 67,
+   "id": "real_newcap/images/view_0067.png",
+   "deg": 3.6216245426827696
+  },
+  {
+   "index": 68,
+   "id": "real_newcap/images/view_0068.png",
+   "deg": 3.621758787814996
+  },
+  {
+   "index": 69,
+   "id": "real_newcap/images/view_0069.png",
+   "deg": 3.6219239178454807
+  },
+  {
+   "index": 70,
+   "id": "real_newcap/images/view_0070.png",
+   "deg": 3.6222152240507834
+  },
+  {
+   "index": 71,
+   "id": "real_newcap/images/view_0071.png",
+   "deg": 3.622521238531064
+  },
+  {
+   "index": 72,
+   "id": "real_newcap/images/view_0072.png",
+   "deg": 3.622844835524987
+  },
+  {
+   "index": 73,
+   "id": "real_newcap/images/view_0073.png",
+   "deg": 3.62336863127614
+  },
+  {
+   "index": 74,
+   "id": "real_newcap/images/view_0074.png",
+   "deg": 3.623791214219265
+  },
+  {
+   "index": 75,
+   "id": "real_newcap/images/view_0075.png",
+   "deg": 3.624406187732053
+  },
+  {
+   "index": 76,
+   "id": "real_newcap/images/view_0076.png",
+   "deg": 3.6249478883359822
+  },
+  {
+   "index": 77,
+   "id": "real_newcap/images/view_0077.png",
+   "deg": 3.6256198505583717
+  },
+  {
+   "index": 78,
+   "id": "real_newcap/images/view_0078.png",
+   "deg": 3.626412781055039
+  },
+  {
+   "index": 79,
+   "id": "real_newcap/images/view_0079.png",
+   "deg": 3.627261517861919
+  },
+  {
+   "index": 80,
+   "id": "real_newcap/images/view_0080.png",
+   "deg": 3.6279761109709217
+  },
+  {
+   "index": 81,
+   "id": "real_newcap/images/view_0081.png",
+   "deg": 3.6289201965376434
+  },
+  {
+   "index": 82,
+   "id": "real_newcap/images/view_0082.png",
+   "deg": 3.629853970537586
+  },
+  {
+   "index": 83,
+   "id": "real_newcap/images/view_0083.png",
+   "deg": 3.6308613178790585
+  },
+  {
+   "index": 84,
+   "id": "real_newcap/images/view_0084.png",
+   "deg": 3.6317686176405797
+  },
+  {
+   "index": 85,
+   "id": "real_newcap/images/view_0085.png",
+   "deg": 3.632977502630832
+  },
+  {
+   "index": 86,
+   "id": "real_newcap/images/view_0086.png",
+   "deg": 3.6339969916986865
+  },
+  {
+   "index": 87,
+   "id": "real_newcap/images/view_0087.png",
+   "deg": 3.6352924311454236
+  },
+  {
+   "index": 88,
+   "id": "real_newcap/images/view_0088.png",
+   "deg": 3.6363524892116135
+  },
+  {
+   "index": 89,
+   "id": "real_newcap/images/view_0089.png",
+   "deg": 3.6374641651824824
+  },
+  {
+   "index": 90,
+   "id": "real_newcap/images/view_0090.png",
+   "deg": 3.6388369659823305
+  },
+  {
+   "index": 91,
+   "id": "real_newcap/images/view_0091.png",
+   "deg": 3.640211698963703
+  },
+  {
+   "index": 92,
+   "id": "real_newcap/images/view_0092.png",
+   "deg": 3.641362077740986
+  },
+  {
+   "index": 93,
+   "id": "real_newcap/images/view_0093.png",
+   "deg": 3.64285714438399
+  },
+  {
+   "index": 94,
+   "id": "real_newcap/images/view_0094.png",
+   "deg": 3.64404206871782
+  },
+  {
+   "index": 95,
+   "id": "real_newcap/images/view_0095.png",
+   "deg": 3.6455756963178607
+  },
+  {
+   "index": 96,
+   "id": "real_newcap/images/view_0096.png",
+   "deg": 3.6470344456017885
+  },
+  {
+   "index": 97,
+   "id": "real_newcap/images/view_0097.png",
+   "deg": 3.6484770213265425
+  },
+  {
+   "index": 98,
+   "id": "real_newcap/images/view_0098.png",
+   "deg": 3.6496978384234025
+  },
+  {
+   "index": 99,
+   "id": "real_newcap/images/view_0099.png",
+   "deg": 3.651317414776689
+  },
+  {
+   "index": 100,
+   "id": "real_newcap/images/view_0100.png",
+   "deg": 3.6525886835301273
+  },
+  {
+   "index": 101,
+   "id": "real_newcap/images/view_0101.png",
+   "deg": 3.654032415022473
+  },
+  {
+   "index": 102,
+   "id": "real_newcap/images/view_0102.png",
+   "deg": 3.655588300771803
+  },
+  {
+   "index": 103,
+   "id": "real_newcap/images/view_0103.png",
+   "deg": 3.656731359087234
+  },
+  {
+   "index": 104,
+   "id": "real_newcap/images/view_0104.png",
+   "deg": 3.6584705597182894
+  },
+  {
+   "index": 105,
+   "id": "real_newcap/images/view_0105.png",
+   "deg": 3.6596418551940615
+  },
+  {
+   "index": 106,
+   "id": "real_newcap/images/view_0106.png",
+   "deg": 3.661076365297959
+  },
+  {
+   "index": 107,
+   "id": "real_newcap/images/view_0107.png",
+   "deg": 3.662453684556334
+  },
+  {
+   "index": 108,
+   "id": "real_newcap/images/view_0108.png",
+   "deg": 3.663728751095801
+  },
+  {
+   "index": 109,
+   "id": "real_newcap/images/view_0109.png",
+   "deg": 3.665114873517147
+  },
+  {
+   "index": 110,
+   "id": "real_newcap/images/view_0110.png",
+   "deg": 3.6665105466616956
+  },
+  {
+   "index": 111,
+   "id": "real_newcap/images/view_0111.png",
+   "deg": 3.6678065546823775
+  },
+  {
+   "index": 112,
+   "id": "real_newcap/images/view_0112.png",
+   "deg": 3.6692272079382433
+  },
+  {
+   "index": 113,
+   "id": "real_newcap/images/view_0113.png",
+   "deg": 3.6703393866754923
+  },
+  {
+   "index": 114,
+   "id": "real_newcap/images/view_0114.png",
+   "deg": 3.6716604073860264
+  },
+  {
+   "index": 115,
+   "id": "real_newcap/images/view_0115.png",
+   "deg": 3.672680136151805
+  },
+  {
+   "index": 116,
+   "id": "real_newcap/images/view_0116.png",
+   "deg": 3.6739114629098912
+  },
+  {
+   "index": 117,
+   "id": "real_newcap/images/view_0117.png",
+   "deg": 3.6748813409779784
+  },
+  {
+   "index": 118,
+   "id": "real_newcap/images/view_0118.png",
+   "deg": 3.6760746813832936
+  },
+  {
+   "index": 119,
+   "id": "real_newcap/images/view_0119.png",
+   "deg": 3.6770033867204344
+  },
+  {
+   "index": 120,
+   "id": "real_newcap/images/view_0120.png",
+   "deg": 3.6778973724665764
+  },
+  {
+   "index": 121,
+   "id": "real_newcap/images/view_0121.png",
+   "deg": 3.6787528587440144
+  },
+  {
+   "index": 122,
+   "id": "real_newcap/images/view_0122.png",
+   "deg": 3.6797435535686525
+  },
+  {
+   "index": 123,
+   "id": "real_newcap/images/view_0123.png",
+   "deg": 3.680473130938792
+  },
+  {
+   "index": 124,
+   "id": "real_newcap/images/view_0124.png",
+   "deg": 3.6811564437625295
+  },
+  {
+   "index": 125,
+   "id": "real_newcap/images/view_0125.png",
+   "deg": 3.6819295561285994
+  },
+  {
+   "index": 126,
+   "id": "real_newcap/images/view_0126.png",
+   "deg": 3.682493566212821
+  },
+  {
+   "index": 127,
+   "id": "real_newcap/images/view_0127.png",
+   "deg": 3.683144835470615
+  },
+  {
+   "index": 128,
+   "id": "real_newcap/images/view_0128.png",
+   "deg": 3.683616857640242
+  },
+  {
+   "index": 129,
+   "id": "real_newcap/images/view_0129.png",
+   "deg": 3.684048316906767
+  },
+  {
+   "index": 130,
+   "id": "real_newcap/images/view_0130.png",
+   "deg": 3.684415985866059
+  },
+  {
+   "index": 131,
+   "id": "real_newcap/images/view_0131.png",
+   "deg": 3.684789584253157
+  },
+  {
+   "index": 132,
+   "id": "real_newcap/images/view_0132.png",
+   "deg": 3.6850299881328175
+  },
+  {
+   "index": 133,
+   "id": "real_newcap/images/view_0133.png",
+   "deg": 3.6852631188035367
+  },
+  {
+   "index": 134,
+   "id": "real_newcap/images/view_0134.png",
+   "deg": 3.6853854138352453
+  },
+  {
+   "index": 135,
+   "id": "real_newcap/images/view_0135.png",
+   "deg": 3.685451307672853
+  },
+  {
+   "index": 136,
+   "id": "real_newcap/images/view_0136.png",
+   "deg": 3.6854612648331977
+  },
+  {
+   "index": 137,
+   "id": "real_newcap/images/view_0137.png",
+   "deg": 3.6854110849287443
+  },
+  {
+   "index": 138,
+   "id": "real_newcap/images/view_0138.png",
+   "deg": 3.685274339739469
+  },
+  {
+   "index": 139,
+   "id": "real_newcap/images/view_0139.png",
+   "deg": 3.6851033051714013
+  }
+ ],
+ "val": [],
+ "test": [
+  {
+   "index": 140,
+   "id": "real_newcap/images/view_0140.png",
+   "deg": 22.11314445705199
+  },
+  {
+   "index": 141,
+   "id": "real_newcap/images/view_0141.png",
+   "deg": 22.115604573506808
+  },
+  {
+   "index": 142,
+   "id": "real_newcap/images/view_0142.png",
+   "deg": 22.118143867988923
+  },
+  {
+   "index": 143,
+   "id": "real_newcap/images/view_0143.png",
+   "deg": 22.121339716297985
+  },
+  {
+   "index": 144,
+   "id": "real_newcap/images/view_0144.png",
+   "deg": 22.12393277972024
+  },
+  {
+   "index": 145,
+   "id": "real_newcap/images/view_0145.png",
+   "deg": 22.12729796684611
+  },
+  {
+   "index": 146,
+   "id": "real_newcap/images/view_0146.png",
+   "deg": 22.13014831210453
+  },
+  {
+   "index": 147,
+   "id": "real_newcap/images/view_0147.png",
+   "deg": 22.133043475821793
+  },
+  {
+   "index": 148,
+   "id": "real_newcap/images/view_0148.png",
+   "deg": 22.136708194295597
+  },
+  {
+   "index": 149,
+   "id": "real_newcap/images/view_0149.png",
+   "deg": 22.13977451521423
+  },
+  {
+   "index": 150,
+   "id": "real_newcap/images/view_0150.png",
+   "deg": 22.1437411914339
+  },
+  {
+   "index": 151,
+   "id": "real_newcap/images/view_0151.png",
+   "deg": 22.146996722344166
+  },
+  {
+   "index": 152,
+   "id": "real_newcap/images/view_0152.png",
+   "deg": 22.15028770294517
+  },
+  {
+   "index": 153,
+   "id": "real_newcap/images/view_0153.png",
+   "deg": 22.154483345610853
+  },
+  {
+   "index": 154,
+   "id": "real_newcap/images/view_0154.png",
+   "deg": 22.15787574169045
+  },
+  {
+   "index": 155,
+   "id": "real_newcap/images/view_0155.png",
+   "deg": 22.161331578316425
+  },
+  {
+   "index": 156,
+   "id": "real_newcap/images/view_0156.png",
+   "deg": 22.1647515576877
+  },
+  {
+   "index": 157,
+   "id": "real_newcap/images/view_0157.png",
+   "deg": 22.16885465318568
+  },
+  {
+   "index": 158,
+   "id": "real_newcap/images/view_0158.png",
+   "deg": 22.17293508341467
+  },
+  {
+   "index": 159,
+   "id": "real_newcap/images/view_0159.png",
+   "deg": 22.17634935581583
+  },
+  {
+   "index": 160,
+   "id": "real_newcap/images/view_0160.png",
+   "deg": 22.179835853552795
+  },
+  {
+   "index": 161,
+   "id": "real_newcap/images/view_0161.png",
+   "deg": 22.184207408448366
+  },
+  {
+   "index": 162,
+   "id": "real_newcap/images/view_0162.png",
+   "deg": 22.187745806418732
+  },
+  {
+   "index": 163,
+   "id": "real_newcap/images/view_0163.png",
+   "deg": 22.191229913273894
+  },
+  {
+   "index": 164,
+   "id": "real_newcap/images/view_0164.png",
+   "deg": 22.194628705359385
+  },
+  {
+   "index": 165,
+   "id": "real_newcap/images/view_0165.png",
+   "deg": 22.198883732249904
+  },
+  {
+   "index": 166,
+   "id": "real_newcap/images/view_0166.png",
+   "deg": 22.202276764093348
+  },
+  {
+   "index": 167,
+   "id": "real_newcap/images/view_0167.png",
+   "deg": 22.205530105828235
+  },
+  {
+   "index": 168,
+   "id": "real_newcap/images/view_0168.png",
+   "deg": 22.208757149613085
+  },
+  {
+   "index": 169,
+   "id": "real_newcap/images/view_0169.png",
+   "deg": 22.21274320058486
+  },
+  {
+   "index": 170,
+   "id": "real_newcap/images/view_0170.png",
+   "deg": 22.215925517843125
+  },
+  {
+   "index": 171,
+   "id": "real_newcap/images/view_0171.png",
+   "deg": 22.21896924009335
+  },
+  {
+   "index": 172,
+   "id": "real_newcap/images/view_0172.png",
+   "deg": 22.22259591878721
+  },
+  {
+   "index": 173,
+   "id": "real_newcap/images/view_0173.png",
+   "deg": 22.225298726810806
+  },
+  {
+   "index": 174,
+   "id": "real_newcap/images/view_0174.png",
+   "deg": 22.22858883544711
+  },
+  {
+   "index": 175,
+   "id": "real_newcap/images/view_0175.png",
+   "deg": 22.23121058183408
+  },
+  {
+   "index": 176,
+   "id": "real_newcap/images/view_0176.png",
+   "deg": 22.233757489323036
+  },
+  {
+   "index": 177,
+   "id": "real_newcap/images/view_0177.png",
+   "deg": 22.236765586997702
+  },
+  {
+   "index": 178,
+   "id": "real_newcap/images/view_0178.png",
+   "deg": 22.239034135113567
+  },
+  {
+   "index": 179,
+   "id": "real_newcap/images/view_0179.png",
+   "deg": 22.241668749183408
+  },
+  {
+   "index": 180,
+   "id": "real_newcap/images/view_0180.png",
+   "deg": 22.243646128242204
+  },
+  {
+   "index": 181,
+   "id": "real_newcap/images/view_0181.png",
+   "deg": 22.245986895185222
+  },
+  {
+   "index": 182,
+   "id": "real_newcap/images/view_0182.png",
+   "deg": 22.247764295205094
+  },
+  {
+   "index": 183,
+   "id": "real_newcap/images/view_0183.png",
+   "deg": 22.249426344908805
+  },
+  {
+   "index": 184,
+   "id": "real_newcap/images/view_0184.png",
+   "deg": 22.25136011048453
+  },
+  {
+   "index": 185,
+   "id": "real_newcap/images/view_0185.png",
+   "deg": 22.25276692513006
+  },
+  {
+   "index": 186,
+   "id": "real_newcap/images/view_0186.png",
+   "deg": 22.254045758711836
+  },
+  {
+   "index": 187,
+   "id": "real_newcap/images/view_0187.png",
+   "deg": 22.25518706938744
+  },
+  {
+   "index": 188,
+   "id": "real_newcap/images/view_0188.png",
+   "deg": 22.25640227309006
+  },
+  {
+   "index": 189,
+   "id": "real_newcap/images/view_0189.png",
+   "deg": 22.257198449509044
+  },
+  {
+   "index": 190,
+   "id": "real_newcap/images/view_0190.png",
+   "deg": 22.257859463974594
+  },
+  {
+   "index": 191,
+   "id": "real_newcap/images/view_0191.png",
+   "deg": 22.25848998193203
+  },
+  {
+   "index": 192,
+   "id": "real_newcap/images/view_0192.png",
+   "deg": 22.258838148340367
+  },
+  {
+   "index": 193,
+   "id": "real_newcap/images/view_0193.png",
+   "deg": 22.259073116617877
+  },
+  {
+   "index": 194,
+   "id": "real_newcap/images/view_0194.png",
+   "deg": 22.259100710878162
+  },
+  {
+   "index": 195,
+   "id": "real_newcap/images/view_0195.png",
+   "deg": 22.25898402628593
+  },
+  {
+   "index": 196,
+   "id": "real_newcap/images/view_0196.png",
+   "deg": 22.258724834365033
+  },
+  {
+   "index": 197,
+   "id": "real_newcap/images/view_0197.png",
+   "deg": 22.258185836085694
+  },
+  {
+   "index": 198,
+   "id": "real_newcap/images/view_0198.png",
+   "deg": 22.257577781440602
+  },
+  {
+   "index": 199,
+   "id": "real_newcap/images/view_0199.png",
+   "deg": 22.256828184325673
+  },
+  {
+   "index": 200,
+   "id": "real_newcap/images/view_0200.png",
+   "deg": 22.255951706912008
+  },
+  {
+   "index": 201,
+   "id": "real_newcap/images/view_0201.png",
+   "deg": 22.254692530557083
+  },
+  {
+   "index": 202,
+   "id": "real_newcap/images/view_0202.png",
+   "deg": 22.253561889353797
+  },
+  {
+   "index": 203,
+   "id": "real_newcap/images/view_0203.png",
+   "deg": 22.251977431649507
+  },
+  {
+   "index": 204,
+   "id": "real_newcap/images/view_0204.png",
+   "deg": 22.25057114728775
+  },
+  {
+   "index": 205,
+   "id": "real_newcap/images/view_0205.png",
+   "deg": 22.248668297453086
+  },
+  {
+   "index": 206,
+   "id": "real_newcap/images/view_0206.png",
+   "deg": 22.24697713700814
+  },
+  {
+   "index": 207,
+   "id": "real_newcap/images/view_0207.png",
+   "deg": 22.244667218722114
+  },
+  {
+   "index": 208,
+   "id": "real_newcap/images/view_0208.png",
+   "deg": 22.242665337503905
+  },
+  {
+   "index": 209,
+   "id": "real_newcap/images/view_0209.png",
+   "deg": 22.240005685317886
+  },
+  {
+   "index": 210,
+   "id": "real_newcap/images/view_0210.png",
+   "deg": 22.237751315225324
+  },
+  {
+   "index": 211,
+   "id": "real_newcap/images/view_0211.png",
+   "deg": 22.235389793095447
+  },
+  {
+   "index": 212,
+   "id": "real_newcap/images/view_0212.png",
+   "deg": 22.23228704624387
+  },
+  {
+   "index": 213,
+   "id": "real_newcap/images/view_0213.png",
+   "deg": 22.229660160039526
+  },
+  {
+   "index": 214,
+   "id": "real_newcap/images/view_0214.png",
+   "deg": 22.227059421960277
+  },
+  {
+   "index": 215,
+   "id": "real_newcap/images/view_0215.png",
+   "deg": 22.2238734926988
+  },
+  {
+   "index": 216,
+   "id": "real_newcap/images/view_0216.png",
+   "deg": 22.220464022825336
+  },
+  {
+   "index": 217,
+   "id": "real_newcap/images/view_0217.png",
+   "deg": 22.21749536511304
+  },
+  {
+   "index": 218,
+   "id": "real_newcap/images/view_0218.png",
+   "deg": 22.214427125585136
+  },
+  {
+   "index": 219,
+   "id": "real_newcap/images/view_0219.png",
+   "deg": 22.21055787621287
+  },
+  {
+   "index": 220,
+   "id": "real_newcap/images/view_0220.png",
+   "deg": 22.2073446762404
+  },
+  {
+   "index": 221,
+   "id": "real_newcap/images/view_0221.png",
+   "deg": 22.203984405545025
+  },
+  {
+   "index": 222,
+   "id": "real_newcap/images/view_0222.png",
+   "deg": 22.20046534367341
+  },
+  {
+   "index": 223,
+   "id": "real_newcap/images/view_0223.png",
+   "deg": 22.19686864756951
+  },
+  {
+   "index": 224,
+   "id": "real_newcap/images/view_0224.png",
+   "deg": 22.19331856693792
+  },
+  {
+   "index": 225,
+   "id": "real_newcap/images/view_0225.png",
+   "deg": 22.189796572270925
+  },
+  {
+   "index": 226,
+   "id": "real_newcap/images/view_0226.png",
+   "deg": 22.18625836135059
+  },
+  {
+   "index": 227,
+   "id": "real_newcap/images/view_0227.png",
+   "deg": 22.181803692582285
+  },
+  {
+   "index": 228,
+   "id": "real_newcap/images/view_0228.png",
+   "deg": 22.178283912417214
+  },
+  {
+   "index": 229,
+   "id": "real_newcap/images/view_0229.png",
+   "deg": 22.17482945760466
+  },
+  {
+   "index": 230,
+   "id": "real_newcap/images/view_0230.png",
+   "deg": 22.17056848270437
+  },
+  {
+   "index": 231,
+   "id": "real_newcap/images/view_0231.png",
+   "deg": 22.167452386740127
+  },
+  {
+   "index": 232,
+   "id": "real_newcap/images/view_0232.png",
+   "deg": 22.163550914059236
+  },
+  {
+   "index": 233,
+   "id": "real_newcap/images/view_0233.png",
+   "deg": 22.159649529050988
+  },
+  {
+   "index": 234,
+   "id": "real_newcap/images/view_0234.png",
+   "deg": 22.156403326427775
+  },
+  {
+   "index": 235,
+   "id": "real_newcap/images/view_0235.png",
+   "deg": 22.152168910846203
+  },
+  {
+   "index": 236,
+   "id": "real_newcap/images/view_0236.png",
+   "deg": 22.148628241803866
+  },
+  {
+   "index": 237,
+   "id": "real_newcap/images/view_0237.png",
+   "deg": 22.145213596006858
+  },
+  {
+   "index": 238,
+   "id": "real_newcap/images/view_0238.png",
+   "deg": 22.141982067171266
+  },
+  {
+   "index": 239,
+   "id": "real_newcap/images/view_0239.png",
+   "deg": 22.1388427796342
+  },
+  {
+   "index": 240,
+   "id": "real_newcap/images/view_0240.png",
+   "deg": 22.135023721874262
+  },
+  {
+   "index": 241,
+   "id": "real_newcap/images/view_0241.png",
+   "deg": 22.13206814532973
+  },
+  {
+   "index": 242,
+   "id": "real_newcap/images/view_0242.png",
+   "deg": 22.12851566937374
+  },
+  {
+   "index": 243,
+   "id": "real_newcap/images/view_0243.png",
+   "deg": 22.12571039136551
+  },
+  {
+   "index": 244,
+   "id": "real_newcap/images/view_0244.png",
+   "deg": 22.122870484115964
+  },
+  {
+   "index": 245,
+   "id": "real_newcap/images/view_0245.png",
+   "deg": 22.120081405440402
+  },
+  {
+   "index": 246,
+   "id": "real_newcap/images/view_0246.png",
+   "deg": 22.117424697690097
+  },
+  {
+   "index": 247,
+   "id": "real_newcap/images/view_0247.png",
+   "deg": 22.114251679436467
+  },
+  {
+   "index": 248,
+   "id": "real_newcap/images/view_0248.png",
+   "deg": 22.111820227715498
+  },
+  {
+   "index": 249,
+   "id": "real_newcap/images/view_0249.png",
+   "deg": 22.10946537390761
+  },
+  {
+   "index": 250,
+   "id": "real_newcap/images/view_0250.png",
+   "deg": 22.107265141822975
+  },
+  {
+   "index": 251,
+   "id": "real_newcap/images/view_0251.png",
+   "deg": 22.105265976964912
+  },
+  {
+   "index": 252,
+   "id": "real_newcap/images/view_0252.png",
+   "deg": 22.10350817786556
+  },
+  {
+   "index": 253,
+   "id": "real_newcap/images/view_0253.png",
+   "deg": 22.10150493986994
+  },
+  {
+   "index": 254,
+   "id": "real_newcap/images/view_0254.png",
+   "deg": 22.099938879586517
+  },
+  {
+   "index": 255,
+   "id": "real_newcap/images/view_0255.png",
+   "deg": 22.098445183055127
+  },
+  {
+   "index": 256,
+   "id": "real_newcap/images/view_0256.png",
+   "deg": 22.097109414998705
+  },
+  {
+   "index": 257,
+   "id": "real_newcap/images/view_0257.png",
+   "deg": 22.095933783858335
+  },
+  {
+   "index": 258,
+   "id": "real_newcap/images/view_0258.png",
+   "deg": 22.094718000996966
+  },
+  {
+   "index": 259,
+   "id": "real_newcap/images/view_0259.png",
+   "deg": 22.093921151406807
+  },
+  {
+   "index": 260,
+   "id": "real_newcap/images/view_0260.png",
+   "deg": 22.09311647897945
+  },
+  {
+   "index": 261,
+   "id": "real_newcap/images/view_0261.png",
+   "deg": 22.092621173588082
+  },
+  {
+   "index": 262,
+   "id": "real_newcap/images/view_0262.png",
+   "deg": 22.092275877393348
+  },
+  {
+   "index": 263,
+   "id": "real_newcap/images/view_0263.png",
+   "deg": 22.092034552858866
+  },
+  {
+   "index": 264,
+   "id": "real_newcap/images/view_0264.png",
+   "deg": 22.09198605887552
+  },
+  {
+   "index": 265,
+   "id": "real_newcap/images/view_0265.png",
+   "deg": 22.092095523748714
+  },
+  {
+   "index": 266,
+   "id": "real_newcap/images/view_0266.png",
+   "deg": 22.0924357816514
+  },
+  {
+   "index": 267,
+   "id": "real_newcap/images/view_0267.png",
+   "deg": 22.09288179951464
+  },
+  {
+   "index": 268,
+   "id": "real_newcap/images/view_0268.png",
+   "deg": 22.093493763253583
+  },
+  {
+   "index": 269,
+   "id": "real_newcap/images/view_0269.png",
+   "deg": 22.094285897146964
+  },
+  {
+   "index": 270,
+   "id": "real_newcap/images/view_0270.png",
+   "deg": 22.095256906905863
+  },
+  {
+   "index": 271,
+   "id": "real_newcap/images/view_0271.png",
+   "deg": 22.096371061354684
+  },
+  {
+   "index": 272,
+   "id": "real_newcap/images/view_0272.png",
+   "deg": 22.097502026607106
+  },
+  {
+   "index": 273,
+   "id": "real_newcap/images/view_0273.png",
+   "deg": 22.09899965762427
+  },
+  {
+   "index": 274,
+   "id": "real_newcap/images/view_0274.png",
+   "deg": 22.1006963968837
+  },
+  {
+   "index": 275,
+   "id": "real_newcap/images/view_0275.png",
+   "deg": 22.10227856227653
+  },
+  {
+   "index": 276,
+   "id": "real_newcap/images/view_0276.png",
+   "deg": 22.104040706380367
+  },
+  {
+   "index": 277,
+   "id": "real_newcap/images/view_0277.png",
+   "deg": 22.106447730866094
+  },
+  {
+   "index": 278,
+   "id": "real_newcap/images/view_0278.png",
+   "deg": 22.108489503140845
+  },
+  {
+   "index": 279,
+   "id": "real_newcap/images/view_0279.png",
+   "deg": 22.110638375583427
+  }
+ ],
+ "excluded": []
+}
